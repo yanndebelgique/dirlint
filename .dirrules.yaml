@@ -30,5 +30,5 @@
 - /test_directories  # Test fixtures with sample .dirrules.yaml files
 - /.git  # Git version control directory
 - /.github  # GitHub workflows and configuration
-- /.claude  # Claude Code settings
-- /node_modules  # NPM dependencies
+- /?.claude  # Claude Code settings
+- /?node_modules  # NPM dependencies
