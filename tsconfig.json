@@ -2,5 +2,6 @@
   "compilerOptions": {
     "strict": true,
     "lib": ["dom", "es2019"]
-  }
+  },
+  "exclude": ["node_modules", "bin", "tests", "demo", "test_directories", "coverage", "vitest.config.ts"]
 }

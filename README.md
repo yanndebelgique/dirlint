@@ -69,6 +69,18 @@ required_directories:
 
 See [EXAMPLES.md](./EXAMPLES.md) for detailed examples and use cases.
 
+## Development
+
+```bash
+npm ci
+npm test                 # Vitest: every case in test_directories is asserted valid/invalid
+npm run test:coverage    # same, with a coverage report
+npm run test:e2e         # builds, then runs the CLI against the projects in demo/
+npm run build            # compiles to bin/ (committed: rebuild and commit it with source changes)
+```
+
+The root `.dirrules.yaml` lists every allowed root entry, so a new root file or folder must be added there.
+
 ## License
 
 ISC
